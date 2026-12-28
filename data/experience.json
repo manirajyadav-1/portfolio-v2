@@ -1,21 +1,58 @@
 {
   "experience": [
     {
-      "role": "Research Analyst",
-      "company": "Black Komodo Investments",
-      "location": "Remote",
+      "role": "SDE-1",
+      "location": "Bengaluru, India",
       "type": "Full-time",
-      "start": "Nov 2026",
+      "start": "Aug 2026",
       "end": "Present",
-      "startDate": "2026-11",
+      "startDate": "2026-08",
       "current": true,
-      "summary": "Researching markets and companies, building financial models, and writing analysis that supports investment decisions.",
-      "highlights": [],
-      "stack": []
+      "summary": "Backend engineering on a pharma distribution platform. Promoted from intern to SDE-1 in Aug 2026.",
+      "highlights": [
+        "Cut median parsing time for multi-page invoices by up to 44% (107s to 60s) by processing pages concurrently, in a pipeline that has parsed 160K+ documents.",
+        "Extended a reminder campaign system that sent 200K+ push notifications to 18K+ business users, by building distributor campaigns and personalised reward messages.",
+        "Removed manual review for about 70% of verified doctor certificates by matching them against 900K+ national medical records.",
+        "Led requirement gathering with clients and shipped features end to end, from design through production release."
+      ],
+      "stack": [
+        "Go",
+        "Gin",
+        "Java",
+        "PostgreSQL",
+        "Redis",
+        "REST APIs",
+        "Microservices",
+        "Docker",
+        "AWS",
+        "CI/CD"
+      ]
+    },
+    {
+      "role": "Software Development Engineer Intern",
+      "location": "Bengaluru, India",
+      "type": "Internship",
+      "start": "Feb 2026",
+      "end": "Aug 2026",
+      "startDate": "2026-02",
+      "current": false,
+      "summary": "",
+      "highlights": [
+        "Raised KYC auto-approval for 7,000+ users by benchmarking fuzzy string-matching algorithms, routing low-confidence invoice matches to a review queue instead of auto-approving them.",
+        "Enabled product and quantity-based cashback across 43K+ credits by enhancing rule matching and per-unit rewards.",
+        "Modelled the sales hierarchy for 20K+ channel partners using recursive CTEs, resolving any manager's full team across all states and divisions instantly.",
+        "Shipped a CMS backend with REST APIs for managing products, categories, tags and display ranking."
+      ],
+      "stack": [
+        "Go",
+        "Gin",
+        "PostgreSQL",
+        "Redis",
+        "REST APIs"
+      ]
     },
     {
       "role": "Full Stack Developer Intern",
-      "company": "Black Komodo Investments",
       "location": "Remote",
       "type": "Internship",
       "start": "Jan 2025",
