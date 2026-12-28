@@ -14,7 +14,7 @@ export default function Experience({ index = 3 }) {
                         <TimelineHead title={job.role} meta={`${job.start} — ${job.end}`} />
 
                         <p className="mono text-[12px] text-green-200 mb-[14px]">
-                            {job.company}
+                            {job.type}
                             {job.location ? <span className="text-white-300"> · {job.location}</span> : null}
                         </p>
 
